@@ -1,0 +1,43 @@
+/*Reset */
+|* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Corpo da Página */
+body{
+    font-family: Arial, sans-serif;
+    background-color: rgb(55, 192, 255);
+    color: black;
+}
+
+/*Cabeçalho*/
+header{
+    background-color: rgb(138, 200, 255);
+    text-align: center;
+    color: brown;
+    padding: 20px;
+}
+
+
+/*Banner */
+.banner{
+    background-color: rgb(122, 195, 255);
+    font-family: 'Times New Roman', Times, serif;
+padding: 20px;
+margin: 8;
+border-radius: 10px;
+}
+
+/*Títulos*/
+h3{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h2{
+color: rgb(0, 0, 0);
+background-color: #9dcbff;
+margin: 20px;
+font-family: Arial, Helvetica, sans-serif;
+}

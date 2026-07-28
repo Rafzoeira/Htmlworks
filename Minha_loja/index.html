@@ -1,3 +1,6 @@
+<link rel="stylesheet"
+href="./css/style.css">
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -9,28 +12,36 @@
 <header>
     <nav>
        <h1 id="home">Loja Atomic</h1>
-    </nav>
+    </nav><ul>
 <h2><li><a href="Cadastro.html#Cadastro">Cadastrar</a></li></h2>
-
+</ul>
         <nav class="nav-menu">
         <ul>
     <li><a href="#home">Home</a></li>
     <li><a href="#produto">Produtos</a></li>
+    <li><a href="#sobre">Sobre</a></li>
     <li><a href="contatos.html#contato">Contatos</a></li>
 </ul>
 </nav>
 </header>
-<h1>Conheça-nos</h1>
+<h1 id="sobre">Conheça-nos</h1>
+
+<section>
 <section>
         <video controls src="./video/video.mp4"><source
         width="560"
         height="315" 
         type="video.mp4"
         >
-        Seu navegador não aceita este tipo de arquivo de video         
+        Seu navegador não aceita este tipo de arquivo de video.         
     </video>
     </section>
 
+    <section class="banner" aria-label="Destaque Principal">
+    <h2>Preços Imperdíveis.</h2>
+    <p>Promoções inigualáveis.</p>
+    </section>
+</section>
 <section>
     <h2>Produtos em Destaque:</h2>
     
@@ -42,19 +53,30 @@
             <li><a href="Roupas">Roupas</a></li>
         </ul>
 <table class="product-table">
-<thead>
+<thead style="border: 1;">
 <tr id="produto">
-<th>Produto</th>
-<th>Preço</th>
-<th>Categoria</th>
+<th><h2>Produto</h2></th>
+<th><h2>Preço</h2></th>
+<th><h2>Categoria</h2></th>
 </tr>
 </thead>
 <tbody>
     <h1 id="Eletronicos"></h1>
+    <tr>
+        <figure>
+            <img src="./img/Notebook.webp" 
+            alt="Notebook profissional slim fino."
+            width="400"
+            height="300"
+            loading="lazy"
+            class="product-image"
+            >
+        </figure>
+    </tr>
 <tr>
-<td>Notebook Pro</td>
-<td>R$ 3.500,00</td>
-<td>Eletrônicos</td>
+<td><h3>Notebook Pro</h3></td>
+<td><h2>R$ 3.500,00</h2></td>
+<td><h3>Eletrônicos</h3></td>
 </tr>
 <tr>
 <td>
@@ -73,9 +95,9 @@ class="product-image"
 
 </tr>
 <tr>
-<td>Mouse Gamer</td>
-<td>R$ 180,00</td>
-<td>Eletrônicos</td>
+<td><h3>Mouse Gamer</h3></td>
+<td><h2>R$180,00</h2></td>
+<td><h3>Eletrônicos</h3></td>
 </tr>
 <tr>
     <td>
@@ -102,7 +124,7 @@ class="product-image"
     <td>
         <figure>
             <img
-            src="./img/fone de ouvido.jpg"
+            src="./img/fone-de-ouvido.jpg"
             alt="Fone de ouvido bluetooth JBL"
             width="300"
             height="400"
@@ -137,25 +159,25 @@ class="product-image"
     <td><h3>Limpeza</h3></td>
 </tr>
 <tr>
-    <td>Sabonete</td>
-    <td>R$ 6,00</td>
-    <td>Limpeza</td>
+    <td><h3>Sabonete</h3></td>
+    <td><h2>R$ 6,00</h2></td>
+    <td><h3>Limpeza</h3></td>
 </tr>
 <tr>
-    <td>Álcool 70</td>
-    <td>R$ 10,00</td>
-    <td>Limpeza</td>
+    <td><h3>Álcool 70</h3></td>
+    <td><h2>R$ 10,00</h2></td>
+    <td><h3>Limpeza</h3></td>
 </tr>
 <tr>
-    <td>Água Sanitária</td>
-    <td>R$ 18,00</td>
-    <td>Limpeza</td>
+    <td><h3>Água Sanitária</h3></td>
+    <td><h2>R$ 18,00</h2></td>
+    <td><h3>Limpeza</h3></td>
 </tr>
 
 <tr id="Moveis">
-<td>Mesa redonda</td>
-<td>R$ 40,00</td>
-<td>Movéis</td>
+<td><h3>Mesa Redonda</h3></td>
+<td><h2>R$30,00</h2></td>
+<td><h3>Móveis</h3></td>
 </tr>
 </tbody>
 </table>
