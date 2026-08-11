@@ -7,8 +7,15 @@
 
 /*Vídeo*/
 
+.Videosection{
+    display: flex;
+ justify-content: center;
+ flex: 1 1 auto;
+}
+
 .Video{
     margin-top: 250;
+    justify-content: center;
 }
 
 /*Corpo da Página */
@@ -18,22 +25,39 @@ body{
     color: black;
 }
 
+section{
+    text-align: center;
+}
+
 /*Cabeçalho*/
+.nav-menu ul {
+ display: flex;
+ justify-content: center;
+ list-style: none;
+ flex-wrap: wrap;
+}
+
 nav ul li{
-    display: inline-block;
-    margin-right: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 20px;
     
 }
 
+
+
 .nav-menu a{
-display: inline-block;
-font-size: larger;
-padding: 50px 50px;
-background-color: whitesmoke;
-color:  brown;
-text-decoration: solid;
-transition: background 0.3s;
-border-radius: 10px
+    display: flex;
+    padding:50px 50px;
+    background:white;
+    color:brown;
+    border-radius:10px;
+    text-decoration:none;
+    transition: background 0.3s;
+    border-radius: 10px
 }
 
 .nav-menu a:hover{
@@ -54,20 +78,34 @@ header{
     margin-top: -8;
     position:fixed;
     width: 100%;
+    z-index: 1000;
 }
 
 /*Product Card*/
 
-.Product-Card{
-    background-color: white;
-    padding: 30px 30px;
-    padding-bottom: 60px;
-    border-radius: 10px;
-    margin-bottom: 10px;
-    display: inline-block;
+.Products{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
 }
 
 
+.Product-Card{
+    background-color: white;
+    align-items: center;
+    padding: 30px 30px;
+    padding-bottom: 60px;
+    border-radius: 10px;
+    width: 400;
+    position: relative;
+}
+
+.Badge{
+    position: absolute;
+    top: -65;
+    right: -45;
+}
 
 
 .preço-de-produto{
@@ -78,9 +116,11 @@ header{
 
 /*Cadastro Button*/
 .Register-button{
+    align-items: center;
+    flex-wrap: wrap;
     display: inline-block;
     font-size: large;
-    padding: 30px 30px;
+    padding: 40px 40px;
     background-color: #007BFF;
     color: white;
     text-decoration: solid;
@@ -93,9 +133,7 @@ header{
     background-color: #034e9f;
 }
 
-section{
-    text-align: center;
-}
+
 
 /*Banner */
 .banner{
@@ -108,10 +146,93 @@ border-radius: 10px;
 
 /*Formulários*/
 
+.Legend{
+    font-size: 35;
+}
 
+form{
+    flex-wrap: wrap;
+    margin-left: 700;
+    margin-top: 200;
+    background-color:white;
+    border: 0;
+    border-radius: 10px;
+    width: 500;
+    text-align: center;
+}
+
+fieldset{
+    display: flex;
+    border-radius: 10px;
+    border: 0;
+    text-align: center;
+    
+}
+
+.Label{
+    font-size: 25;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+input{
+padding: 10;
+border: 0;
+border-radius: 10px;
+background-color: whitesmoke;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: x-large;
+text-align: center;
+}
+
+.submit-button{
+    font-size: 80px;
+    padding: 10px;
+    border: 0;
+    border-radius: 10px;
+    background-color: rgb(133, 204, 255);
+    color: white;
+}
 
 /*Títulos*/
 h3{
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
+/*Tablet*/
+@media (min-width:330px){
+.nav-menu ul {
+height: 50%;
+}
+nav ul li{
+size: -150;
+}
+.nav-menu a{
+    size: -150;
+}
+header{
+    size: -150;
+}
+
+    .Video{
+    margin-top: 600;
+    width: 375;
+    margin-left: 75;
+}
+    .Products{
+        width: 100;
+        grid-template-columns: 1fr 1fr;
+    }
+    .nav-menu a{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/*PC*/
+@media (min-width:1024px){
+    .Products{
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+    }
+    .nav-menu a{
+        grid-template-columns: 1fr 1fr;
+        }
+    }

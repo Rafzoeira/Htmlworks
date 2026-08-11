@@ -1,7 +1,7 @@
 <link rel="stylesheet"
 href="./css/style.css">
 
-<h1>Loja Atomic</h1>
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -10,9 +10,12 @@ href="./css/style.css">
     <title>index</title>
 </head>
 <header>
+ <nav>
+       <h1 id="home">Loja Atomic</h1>
+    </nav>
         <nav class="nav-menu">
         <ul>
-    <li><a href="index.html#home">Home</a></li>
+    <li><a href="index2.html#home">Home</a></li>
     <li><a href="#produto">Produtos</a></li>
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="contatos.html#contato">Contatos</a></li>
@@ -20,34 +23,38 @@ href="./css/style.css">
     </nav>
 </header>
 <body>
-<h2 id="Cadastro">Cadastro</h2>
-
+<h2 id="Login">Cadastro</h2>
+<section>
  <main>
     <section>
-</article>
-
+<section>
     <form id="form-register"
     action="/enviar"
 method="POST"
 >
 <fieldset>
-    <legend>Dados de usuário:</legend>
-<label for="name">Email:</label>
+    <legend class="Legend">Dados de usuário:</legend>
+    <p></p>
+<label class="Label" for="name">Email:</label>
+<p></p>
     <input type="email"
 id="input-email"
 name="email" required
-placeholder="exemplo@email.com">
+placeholder="Seu email.">
 <p></p>
-    <label for="Password">Senha:</label>
+    <label class="Label" for="Password">Senha:</label>
+    <p></p>
     <input type="password"
     id="input-Senha"
     name="senha"
     required
     minlength="8"
-    placeholder="Pelo menos 8 caracteres"
+    placeholder="Sua senha."
     >
-<button type="submit">Enviar</button>
+    <p></p>
+<button class="submit-button" type="submit">Enviar</button>
     </form>
+    </section>
    </main>
 </section>
 </body>
