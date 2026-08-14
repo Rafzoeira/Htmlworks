@@ -1,0 +1,23 @@
+
+header{
+    background-color: blue;
+    text-align: center;
+}
+
+.Nav-menu li{
+    display: inline-block;
+background-color: black;
+margin: 10px;
+padding: 30px;
+color:white;
+border-radius: 5px;
+}
+
+.Nav-menu ul li a{
+    color: white;
+}
+
+body{
+
+    background-color: rgb(12, 54, 87);
+}

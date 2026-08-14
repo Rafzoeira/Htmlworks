@@ -94,6 +94,10 @@ font-family: Arial, sans-serif;
 
  }
 
+.product-Card{
+    display:grid
+}
+
  /* Card */
  .product-card {
  background-color: white;

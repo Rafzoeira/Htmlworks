@@ -18,10 +18,10 @@ const container= document.getElementById("Products");
 Produtos.forEach(
     Produto => {
         const card = document.createElement("article")
-        card.classList.add("product-Card");
+        card.classList.add("Product-Card");
 
         card.innerHTML = `
-        <h2>${Produto.Imagem}</h2>
+        <img class:Product-Image src="${Produto.Imagem}" alt="" width="400" height="300"></img>
         <h2>${Produto.Nome}</h2>
         <h2 class="preço-de-produto">R$${Produto.Preco}</h2>
         <h2>Categoria:${Produto.Categoria}</h2>`
